@@ -4,7 +4,7 @@ for game BeatSaber. This is for modder. For other part, refer to [this](https://
 
 a **backend** library for Simple Stupid Localization
 
-All mods shares the same key pool, so prefix your key with something like your mod id.
+All mods share the same key pool, so prefix your key with something like your mod id.
 
 ## version matrix
 
@@ -118,7 +118,7 @@ void late_load(){
     // You can use a default fmt value to provide an IDE check and compile-time error detect
     std::string result3 = SSL10n::FormatKeyWithDefault("MY_FORMAT_KEY", "the awnswer is {}", 42);
     /*
-        The mod also load csv files from the game's polyglot system, so you can access the game's i18n
+        The mod also feed values from the game's polyglot system, so you can access the game's i18n
         texts. To get the result of some game keys, use the game keys directly or use SSL10n::GameKeys.
     */
     std::string result_game_key = SSL10n::Get(SSL10n::GameKeys::LANGUAGE_THIS_EN);
