@@ -69,7 +69,7 @@ void somewhere_else(){
 
 ```
 
-Don't forget make a pull request to [ssl10n.csv](https://github.com/frto027/ssl10n.csv) so your mod will be avaliable in the crowdin project!
+Don't forget make a pull request to [ssl10n.csv's mod list](https://github.com/frto027/ssl10n.csv/blob/master/src/mods.ts) so your mod will be translated by the community!
 
 # Usage(advanced, with api)
 
