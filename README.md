@@ -153,7 +153,7 @@ There's a test folder, maybe outdated sometimes. In there you can compile an exe
 
 ## About the Language Controller Mod
 
-This library/mod doesn't have UI, what it does is just follows game language.
+This library/mod doesn't have UI, what it does is just ~~follows game language~~ stay in english.
 
 Another language controller mod can be made to control the mod language, or setup some preference like language fallback behaviors.
 
