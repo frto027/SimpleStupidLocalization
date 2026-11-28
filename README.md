@@ -159,7 +159,7 @@ Another language controller mod can be made to control the mod language, or setu
 
 Designed to be work with [Loqolizer](https://github.com/BeatSaberCN/Loqolizer/tree/master).
 
-Naturally works with [PolyglotInject](https://github.com/qe201020335/PolyglotInject).
+~~Naturally works with [PolyglotInject](https://github.com/qe201020335/PolyglotInject).~~
 
 See namespace `SSL10n::LanguageController` in `SSL10n.hpp`
 ## Q&A
