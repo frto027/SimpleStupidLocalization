@@ -73,7 +73,7 @@ Don't forget make a pull request to [ssl10n.csv's mod list](https://github.com/f
 
 # Usage(advanced, with api)
 
-You need handle csv asset manually in this way.
+In this way, you don't need update your `CMakeLists.txt`. However, you need feed key/values by your self, and handle csv file manually (as asset or something else) if exists.
 
 See [SSL10n.hpp](/shared/include/SSL10n.hpp) for more api.
 
