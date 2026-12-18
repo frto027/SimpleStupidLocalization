@@ -1,7 +1,7 @@
 {
     "$schema": "https://raw.githubusercontent.com/Lauriethefish/QuestPatcher.QMod/main/QuestPatcher.QMod/Resources/qmod.schema.json",
     "_QPVersion": "0.1.1",
-    "name": "${mod_name}",
+    "name": "sslocalization",
     "id": "${mod_id}",
     "author": "frto027",
     "version": "${version}",
