@@ -27,8 +27,8 @@
   "packageId": "sslocalization",
   "packageVersion": "0.17.0",
   "linkedBinaries": {
-    "scotland2": [
-      "extern\\libs\\libsl2.so"
+    "paper2_scotland2": [
+      "extern\\libs\\libpaper2_scotland2.so"
     ],
     "beatsaber-hook": [
       "extern\\libs\\libbeatsaber-hook.so"
@@ -36,11 +36,11 @@
     "flamingo": [
       "extern\\libs\\libflamingo.so"
     ],
-    "fmt": [],
-    "paper2_scotland2": [
-      "extern\\libs\\libpaper2_scotland2.so"
-    ],
     "libil2cpp": [],
-    "mod-scripts": []
+    "fmt": [],
+    "mod-scripts": [],
+    "scotland2": [
+      "extern\\libs\\libsl2.so"
+    ]
   }
 }

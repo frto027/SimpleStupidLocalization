@@ -8,5 +8,6 @@
     "description": "a localization library that Keep It Simple Stupid",
     "dependencies": [],
     "libraryFiles": ["libsslocalization.so"],
-    "fileCopies": []
+    "fileCopies": [],
+    "isLibrary": true
 }
