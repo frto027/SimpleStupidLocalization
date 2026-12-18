@@ -25,22 +25,22 @@
   "sharedDir": "shared",
   "buildOut": "extern\\build",
   "packageId": "sslocalization",
-  "packageVersion": "0.17.0",
+  "packageVersion": "0.17.1",
   "linkedBinaries": {
-    "beatsaber-hook": [
-      "extern\\libs\\libbeatsaber-hook.so"
+    "paper2_scotland2": [
+      "extern\\libs\\libpaper2_scotland2.so"
     ],
-    "libil2cpp": [],
+    "scotland2": [
+      "extern\\libs\\libsl2.so"
+    ],
     "fmt": [],
+    "libil2cpp": [],
     "flamingo": [
       "extern\\libs\\libflamingo.so"
     ],
     "mod-scripts": [],
-    "scotland2": [
-      "extern\\libs\\libsl2.so"
-    ],
-    "paper2_scotland2": [
-      "extern\\libs\\libpaper2_scotland2.so"
+    "beatsaber-hook": [
+      "extern\\libs\\libbeatsaber-hook.so"
     ]
   }
 }
