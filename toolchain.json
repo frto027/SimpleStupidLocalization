@@ -30,17 +30,17 @@
     "scotland2": [
       "extern\\libs\\libsl2.so"
     ],
-    "mod-scripts": [],
-    "fmt": [],
     "beatsaber-hook": [
       "extern\\libs\\libbeatsaber-hook.so"
     ],
-    "libil2cpp": [],
+    "flamingo": [
+      "extern\\libs\\libflamingo.so"
+    ],
+    "fmt": [],
     "paper2_scotland2": [
       "extern\\libs\\libpaper2_scotland2.so"
     ],
-    "flamingo": [
-      "extern\\libs\\libflamingo.so"
-    ]
+    "libil2cpp": [],
+    "mod-scripts": []
   }
 }

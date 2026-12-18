@@ -4,13 +4,9 @@
     "name": "${mod_name}",
     "id": "${mod_id}",
     "author": "frto027",
-    "version": "0.17.0",
-    "packageId": "com.beatgames.beatsaber",
+    "version": "${version}",
     "description": "a localization library that Keep It Simple Stupid",
     "dependencies": [],
-    "modFiles": [
-        "${binary}"
-    ],
-    "libraryFiles": [],
+    "libraryFiles": ["libsslocalization.so"],
     "fileCopies": []
 }
