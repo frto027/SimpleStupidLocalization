@@ -27,20 +27,20 @@
   "packageId": "sslocalization",
   "packageVersion": "0.17.0",
   "linkedBinaries": {
-    "paper2_scotland2": [
-      "extern\\libs\\libpaper2_scotland2.so"
-    ],
     "beatsaber-hook": [
       "extern\\libs\\libbeatsaber-hook.so"
     ],
+    "libil2cpp": [],
+    "fmt": [],
     "flamingo": [
       "extern\\libs\\libflamingo.so"
     ],
-    "libil2cpp": [],
-    "fmt": [],
     "mod-scripts": [],
     "scotland2": [
       "extern\\libs\\libsl2.so"
+    ],
+    "paper2_scotland2": [
+      "extern\\libs\\libpaper2_scotland2.so"
     ]
   }
 }
