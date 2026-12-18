@@ -66,7 +66,7 @@ add_compile_definitions(PAPER_ROOT_FOLDER_LENGTH=${FOLDER_LENGTH})
 # Define the code directories
 set(SOURCE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/src)
 set(INCLUDE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/include)
-set(SHARED_DIR ${CMAKE_CURRENT_SOURCE_DIR}/shared/include)
+set(SHARED_DIR ${CMAKE_CURRENT_SOURCE_DIR}/shared)
 
 function(shared_setup TARGET)
     # Add include directories to compilation
