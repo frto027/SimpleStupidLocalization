@@ -19,7 +19,7 @@ N/A | N/A | game 1.40.6, not released
 N/A | N/A | game 1.40.7, not released
 6.\*.\* | ^0.7.0 | bshook 6.4.1, game 1.40.8
 9.\*.\* | ^0.16.0| bshook 9.4.3, game 1.45.3
-10.\*.\* | ^0.17.1| bshook 10.0.0, game 1.47.0
+10.\*.\* | ^0.17.2| bshook 10.0.0, game 1.47.0
 
 
 add this library to your `qpm.json` and rerun `qpm restore`. make sure you're using a proper version.
