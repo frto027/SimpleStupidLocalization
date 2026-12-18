@@ -2,9 +2,9 @@
 
 // clang-format off
 
-#include "beatsaber-hook/shared/callback.hpp"
-#include <fmt/base.h>
-#include <fmt/format.h>
+#include "beatsaber-hook/callback.hpp"
+#include <fmt/fmt/base.h>
+#include <fmt/fmt/format.h>
 #include <locale>
 #include <string>
 #include <optional>

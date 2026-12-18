@@ -1,6 +1,6 @@
 #include "SSL10n.hpp"
 #include "SSLocalInternal.hpp"
-#include "beatsaber-hook/shared/utils.hpp"
+#include "beatsaber-hook/utils.hpp"
 #include "main.hpp"
 #include <ctime>
 #include <list>
@@ -63,7 +63,7 @@ bool parse_csv_cell(std::string_view &remains, std::vector<std::string> &output)
         remains = {};
         return true;
     } else {
-        int end_pos;
+        size_t end_pos;
         for (end_pos = 0; end_pos < remains.size(); end_pos++) {
             if (remains[end_pos] == ',' || remains[end_pos] == '\r' || remains[end_pos] == '\n') {
                 break;
@@ -141,7 +141,7 @@ void parse_csv(std::string_view str) {
                 continue;
             std::string key = line[0];
             auto &keyStorage = langMaps[key];
-            for (int i = 2; i < line.size(); i++) {
+            for (size_t i = 2; i < line.size(); i++) {
                 int lang = i - 2;
                 if (lang < L_English || lang > L_Bosnian)
                     break;

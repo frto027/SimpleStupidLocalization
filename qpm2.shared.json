@@ -1,0 +1,135 @@
+{
+  "$schema": "https://raw.githubusercontent.com/QuestPackageManager/QPM.Package/refs/heads/main/qpm.shared.schema.json",
+  "config": {
+    "configVersion": "2.0.0",
+    "id": "sslocalization",
+    "version": "0.17.0",
+    "additionalData": {
+      "description": "",
+      "author": "",
+      "license": "",
+      "url": "https://github.com/frto027/SimpleStupidLocalization"
+    },
+    "workspace": {
+      "scripts": {
+        "build": [
+          "python3 ./extern/includes/mod-scripts/shared/build.py $0:?"
+        ],
+        "copy": [
+          "python3 ./extern/includes/mod-scripts/shared/cpy.py $0:?"
+        ],
+        "debug": [
+          "python3 ./extern/includes/mod-scripts/shared/debug.py $0:?"
+        ],
+        "log": [
+          "python3 ./extern/includes/mod-scripts/shared/log.py $0:?"
+        ],
+        "profile": [
+          "python3 ./extern/includes/mod-scripts/shared/profile.py $0:?"
+        ],
+        "restart": [
+          "python3 ./extern/includes/mod-scripts/shared/restart.py $0:?"
+        ]
+      },
+      "ndk": "^29.0.14206865",
+      "outBinaries": [
+        "extern/build/libsslocalization.so"
+      ],
+      "toolchainOut": "toolchain.json",
+      "cmake": true
+    },
+    "qmod": {
+      "output": "sslocalization.qmod",
+      "template": "mod.template.json",
+      "searchDirs": [
+        "./build",
+        "./extern/libs"
+      ],
+      "includeFiles": [],
+      "id": "sslocalization"
+    },
+    "dependencies": {
+      "beatsaber-hook": {
+        "versionRange": "^10.0.0",
+        "qmod": "required"
+      },
+      "fmt": {
+        "versionRange": "^12.2.1",
+        "qmod": "required"
+      },
+      "mod-scripts": {
+        "versionRange": "^1.0.2",
+        "qmod": "required"
+      },
+      "paper2_scotland2": {
+        "versionRange": "^4.8.0",
+        "qmod": "required"
+      },
+      "scotland2": {
+        "versionRange": "^0.1.7",
+        "qmod": "none"
+      }
+    },
+    "devDependencies": {},
+    "dependenciesDirectory": "extern",
+    "sharedDirectory": "shared",
+    "compileOptions": {
+      "includePaths": [
+        "include"
+      ]
+    }
+  },
+  "restoredDependencies": {
+    "beatsaber-hook": {
+      "restoredVersion": "10.0.0",
+      "qpkgChecksum": "8044cb3c1bac4959443e696d618f9974a2e42aecc4f5d663ec4c275b2d69b532",
+      "restoredBinaries": [
+        "build/libbeatsaber-hook.so"
+      ],
+      "restoredEnv": {}
+    },
+    "flamingo": {
+      "restoredVersion": "1.3.3",
+      "qpkgChecksum": "0e0e706fd3130af5930d04a264289c05ad3dde14d8a75d63de8b7d3e31f02eac",
+      "restoredBinaries": [
+        "build/libflamingo.so"
+      ],
+      "restoredEnv": {}
+    },
+    "fmt": {
+      "restoredVersion": "12.2.1",
+      "qpkgChecksum": "918012cba1ed2c388ffab91a7bf66e101d0afea8581f0aad9d971097f4217e7d",
+      "restoredBinaries": [],
+      "restoredEnv": {}
+    },
+    "libil2cpp": {
+      "restoredVersion": "39.0.1",
+      "qpkgChecksum": "d842433f7b4674588bbb10cd269914390b2c2baa4d99e99d0cb2133e997305df",
+      "restoredBinaries": [],
+      "restoredEnv": {}
+    },
+    "mod-scripts": {
+      "restoredVersion": "1.0.4",
+      "qpkgChecksum": "aa6df48f2cdef33e615d2b778851c39ed37165bf230cae860b1ccbee57d799f4",
+      "restoredBinaries": [],
+      "restoredEnv": {}
+    },
+    "paper2_scotland2": {
+      "restoredVersion": "4.8.1",
+      "qpkgChecksum": "da6439e3f0f09384cdcf95ee5329ad990ae8d0f96b0e661b093231a955b21f75",
+      "restoredBinaries": [
+        "build/arm64-v8a/libpaper2_scotland2.so"
+      ],
+      "restoredEnv": {}
+    },
+    "scotland2": {
+      "restoredVersion": "0.1.10",
+      "qpkgChecksum": "3588cd163e5cf7c6dd00e2a09d314fe0fd91f1224c47c27d79a5a7ba636804dd",
+      "restoredBinaries": [
+        "build/libsl2.so"
+      ],
+      "restoredEnv": {}
+    }
+  },
+  "env": {}
+}

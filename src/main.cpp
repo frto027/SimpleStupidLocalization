@@ -1,7 +1,7 @@
 #include "main.hpp"
 
 #include "SSLocalInternal.hpp"
-#include "scotland2/shared/modloader.h"
+#include "scotland2/modloader.h"
 #include <fmt/base.h>
 #include <fmt/format.h>
 

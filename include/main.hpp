@@ -2,9 +2,9 @@
 
 // Include the modloader header, which allows us to tell the modloader which mod
 // this is, and the version etc.
-#include "scotland2/shared/modloader.h"
+#include "scotland2/modloader.h"
 
-#include "paper2_scotland2/shared/logger.hpp"
+#include "paper2_scotland2/logger.hpp"
 
 #include "_config.hpp"
 

@@ -1,0 +1,78 @@
+{
+  "configVersion": "2.0.0",
+  "id": "sslocalization",
+  "version": "0.17.0",
+  "additionalData": {
+    "description": "",
+    "license": "",
+    "url": "https://github.com/frto027/SimpleStupidLocalization"
+  },
+  "workspace": {
+    "scripts": {
+      "build": [
+        "python3 ./extern/includes/mod-scripts/build.py $0:?"
+      ],
+      "copy": [
+        "python3 ./extern/includes/mod-scripts/cpy.py $0:?"
+      ],
+      "debug": [
+        "python3 ./extern/includes/mod-scripts/debug.py $0:?"
+      ],
+      "log": [
+        "python3 ./extern/includes/mod-scripts/log.py $0:?"
+      ],
+      "profile": [
+        "python3 ./extern/includes/mod-scripts/profile.py $0:?"
+      ],
+      "restart": [
+        "python3 ./extern/includes/mod-scripts/restart.py $0:?"
+      ]
+    },
+    "ndk": "^29.0.14206865",
+    "outBinaries": [
+      "extern/build/libsslocalization.so"
+    ],
+    "toolchainOut": "toolchain.json",
+    "cmake": true
+  },
+  "qmod": {
+    "id": "sslocalization",
+    "template": "mod.template.json",
+    "output": "sslocalization.qmod",
+    "searchDirs": [
+      "./build",
+      "./extern/libs"
+    ],
+    "includeFiles": []
+  },
+  "dependencies": {
+    "mod-scripts": {
+      "versionRange": "^1.0.2",
+      "qmod": "required"
+    },
+    "beatsaber-hook": {
+      "versionRange": "^10.0.0",
+      "qmod": "required"
+    },
+    "scotland2": {
+      "versionRange": "^0.1.7",
+      "qmod": "none"
+    },
+    "paper2_scotland2": {
+      "versionRange": "^4.8.0",
+      "qmod": "required"
+    },
+    "fmt": {
+      "versionRange": "^12.2.1",
+      "qmod": "required"
+    }
+  },
+  "devDependencies": {},
+  "dependenciesDirectory": "extern",
+  "sharedDirectory": "shared",
+  "compileOptions": {
+    "includePaths": [
+      "include"
+    ]
+  }
+}
