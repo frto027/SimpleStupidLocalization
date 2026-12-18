@@ -64,7 +64,7 @@ jobs:
         workflow_token: ${{ secrets.GITHUB_TOKEN }}
         restore: true
         cache: true
-        publish: false
+        resolve_ndk: true
 
     # if we have a tag, we are making a qpm release
     - name: Setup qpm for release
@@ -78,9 +78,7 @@ jobs:
         publish_token: ${{ secrets.QPM_KEY }}
         version: ${{ steps.version.outputs.VERSION }}
         tag: ${{ steps.version.outputs.TAG }}
-        qpm_release_bin: true
-        qpm_debug_bin: true
-        qpm_qmod: ${{ env.qmod_name }}.qmod
+        resolve_ndk: true
 
     - name: Build & Create Qmod
       run: |
