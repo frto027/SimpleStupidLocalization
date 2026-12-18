@@ -55,6 +55,7 @@ add_compile_options(-Wno-pragma-pack)
 # Expose package metadata
 add_compile_definitions(VERSION="${MOD_VERSION}")
 add_compile_definitions(MOD_ID="${MOD_ID}")
+add_compile_definitions(SSLOCAL_MAIN_MOD)
 
 add_compile_definitions(VERSION_NUMBER=300150000)
 add_compile_definitions(UNITY_6 UNITY_6_3)
